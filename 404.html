@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>404 — Page Not Found | MAN.DEV</title>
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; text-align: center; }
+  .error-card { padding: 56px 48px; max-width: 440px; }
+  .error-code {
+    font-family: "Poppins", sans-serif; font-weight: 700; font-size: 4.5rem;
+    background: linear-gradient(120deg, var(--cyan), var(--violet));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    line-height: 1;
+  }
+  .error-card h1 { margin: 14px 0 10px; font-size: 1.3rem; }
+  .error-card p { color: var(--text-dim); margin-bottom: 28px; }
+</style>
+</head>
+<body data-theme="dark">
+  <canvas id="galaxy"></canvas>
+  <div class="vignette"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="glass error-card">
+    <div class="error-code">404</div>
+    <h1>Lost in space</h1>
+    <p>This page drifted out of orbit. Let's get you back to the portfolio.</p>
+    <a class="glass btn btn-primary" href="/">Back to Home</a>
+  </div>
+  <script>
+    const savedTheme = localStorage.getItem("mandev-theme") || "dark";
+    document.body.setAttribute("data-theme", savedTheme);
+  </script>
+  <script src="galaxy.js" defer></script>
+</body>
+</html>
